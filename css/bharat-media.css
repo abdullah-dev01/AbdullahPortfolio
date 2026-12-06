@@ -593,3 +593,8 @@
     .timeline-text { max-width: 700px; }
   
   }
+
+/* Keep phone screenshots as cards instead of full-length images. */
+.project-img {
+  height: 240px;
+}

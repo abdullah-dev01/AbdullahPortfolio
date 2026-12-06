@@ -1,5 +1,5 @@
-Abdullah Ansari’s Flutter Portfolio 🔥
-Hey there! I’m Abdullah Ansari, a Flutter Developer from Lahore, Pakistan, turning ideas into slick, high-performance mobile apps. This portfolio is my digital playground—showcasing my knack for building scalable iOS/Android apps, weaving in AI magic, and solving real-world problems with code. Ready to see what I can do? Let’s dive in!
+Abdullah AbdulSalam’s Flutter Portfolio 🔥
+Hey there! I’m Abdullah AbdulSalam, a Flutter Developer from Lahore, Pakistan, turning ideas into slick, high-performance mobile apps. This portfolio is my digital playground—showcasing my knack for building scalable iOS/Android apps, weaving in AI magic, and solving real-world problems with code. Ready to see what I can do? Let’s dive in!
 What’s This About?
 This website is my story as a coder who loves crafting apps that actually make a difference. From AI-powered mental health chatbots to real-time logistics trackers, I’ve built solutions that boost engagement, streamline processes, and put smiles on users’ faces. It’s clean, responsive, and packed with my best work.
 Cool Stuff You’ll Find
@@ -37,7 +37,7 @@ Let’s Build Something Epic
 Got an app idea? Need a Flutter pro? I’m your guy. Reach out:
 
 Email: abdullahflutterwork@gmail.com
-LinkedIn: Abdullah Ansari
+LinkedIn: Abdullah AbdulSalam
 GitHub: Your GitHub
 Phone: +92 328 9919004
 
