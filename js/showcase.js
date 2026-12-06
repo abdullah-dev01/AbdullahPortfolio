@@ -287,23 +287,23 @@ const PROJECTS = [
       }
     ]
   },
-  {
-    slug: "claptofind",
-    number: "12",
-    name: "ClapToFind",
-    group: "shop",
-    category: "Phone finder",
-    summary: "Phone finder using on-device sound detection.",
-    problem: "Clap detection uses TensorFlow Lite and does not use cloud processing.",
-    features: [
-      "TensorFlow Lite clap detection",
-      "No cloud processing"
-    ],
-    role: "I implemented the on-device clap-detection feature that helps users find misplaced phones. I integrated TensorFlow Lite to detect claps directly on the device without sending audio to cloud services. I also connected the detection functionality with the application's phone-finding behavior.",
-    tech: ["Flutter", "Dart", "BLoC", "TensorFlow Lite", "On-device audio detection"],
-    links: [],
-    linkNote: "Private project"
-  },
+  // {
+  //   slug: "claptofind",
+  //   number: "12",
+  //   name: "ClapToFind",
+  //   group: "shop",
+  //   category: "Phone finder",
+  //   summary: "Phone finder using on-device sound detection.",
+  //   problem: "Clap detection uses TensorFlow Lite and does not use cloud processing.",
+  //   features: [
+  //     "TensorFlow Lite clap detection",
+  //     "No cloud processing"
+  //   ],
+  //   role: "I implemented the on-device clap-detection feature that helps users find misplaced phones. I integrated TensorFlow Lite to detect claps directly on the device without sending audio to cloud services. I also connected the detection functionality with the application's phone-finding behavior.",
+  //   tech: ["Flutter", "Dart", "BLoC", "TensorFlow Lite", "On-device audio detection"],
+  //   links: [],
+  //   linkNote: "Private project"
+  // },
   {
     slug: "taskai",
     number: "13",
