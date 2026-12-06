@@ -72,8 +72,8 @@ const PROJECTS = [
     name: "Circ Marketplace",
     group: "shop",
     category: "Fashion marketplace",
-    summary: "Buy and sell new or pre-loved clothing.",
-    problem: "The marketplace includes secure payments, smart search filters and product listing.",
+    summary: "Fashion marketplace to buy and sell new or pre-loved clothes, with secure payments, smart search filters, and product listing.",
+    problem: "The marketplace includes secure payments, smart search filters, and easy product listing.",
     features: [
       "Buy and sell new or pre-loved clothing",
       "Secure payments",
@@ -101,7 +101,7 @@ const PROJECTS = [
     name: "PickSpot",
     group: "shop",
     category: "Social-commerce delivery",
-    summary: 'Buyers share a reusable pickup point (a "PickSpot") instead of their address.',
+    summary: "Delivery address app for social commerce. Users get a reusable pickup point instead of sharing their location each time.",
     problem: "The buyer approves the order, pays in the app, tracks the rider in real time and confirms delivery with a private OTP. The seller is paid after delivery is confirmed.",
     features: [
       "Buyer approves the order",
@@ -126,8 +126,8 @@ const PROJECTS = [
     name: "FPL Locksmith",
     group: "shop",
     category: "Service booking",
-    summary: "Service booking for locksmiths.",
-    problem: "The service includes fixed-price booking, live technician tracking, Google Maps, in-app chat and payment options.",
+    summary: "Service booking app to hire locksmiths. Users see fixed pricing, track technicians live, and communicate inside the app.",
+    problem: "The service includes fixed pricing, live Google Maps tracking, in-app chat, and payment options.",
     features: [
       "Fixed-price booking",
       "Live technician tracking",
@@ -135,7 +135,7 @@ const PROJECTS = [
       "In-app chat",
       "Payment options"
     ],
-    role: "I built the Flutter driver application from the ground up and worked on bringing it to production. My work included implementing the service workflow, fixed-price job details, live technician location and arrival tracking, Google Maps integration, in-app chat and payment-related functionality. I focused on delivering a reliable experience for both customers and technicians.",
+    role: "I developed FPL Locksmith, including Google Maps, live technician tracking, secure payments, and in-app chat. I also modernized a legacy Flutter codebase so the application could be released commercially.",
     tech: ["Flutter", "Dart", "BLoC", "Google Maps", "REST APIs", "Real-time location tracking", "In-app chat", "Payment integration"],
     links: [
       {
@@ -147,6 +147,11 @@ const PROJECTS = [
         platform: "",
         label: "Website",
         href: "https://www.fixedpricelocksmith.com/"
+      },
+      {
+        platform: "",
+        label: "Drive",
+        href: "https://drive.google.com/drive/folders/1SBMrxKkcC6sFmvdT3G_z9EwpmewmTa8L"
       }
     ]
   },
@@ -156,7 +161,7 @@ const PROJECTS = [
     name: "GPP (Ghoomo Phiroo)",
     group: "shop",
     category: "Travel booking",
-    summary: "Travel booking app focused on northern Pakistan.",
+    summary: "Travel booking app for tours, mainly in northern Pakistan. Users explore destinations, view packages, and plan trips.",
     problem: "The app is for exploring destinations, viewing tour packages and planning trips.",
     features: [
       "Explore destinations",
@@ -179,7 +184,7 @@ const PROJECTS = [
     name: "MED360",
     group: "shop",
     category: "Healthcare",
-    summary: "Healthcare app for clinics and hospitals.",
+    summary: "Healthcare app for clinics and hospitals. Patients find doctors, book appointments, and join telehealth calls. Admins get dashboards to track performance and manage operations.",
     problem: "Patients find doctors, book appointments and join telehealth consultations. Administrators get dashboards.",
     features: [
       "Patients find doctors",
@@ -229,7 +234,7 @@ const PROJECTS = [
     name: "HelperLog",
     group: "shop",
     category: "Fleet tracking",
-    summary: "Companies assign manifests to truck drivers, track locations and monitor delivery progress in real time.",
+    summary: "Fleet tracking app for companies. Assign truck drivers manifests, track their location, and monitor delivery progress in real time.",
     problem: "Companies assign manifests to truck drivers. Locations and delivery progress are monitored in real time.",
     features: [
       "Companies assign manifests to truck drivers",
@@ -252,8 +257,8 @@ const PROJECTS = [
     name: "Taxi Finder",
     group: "shop",
     category: "Real-time ride-hailing",
-    summary: "Real-time ride-hailing.",
-    problem: "Real-time ride-hailing with WebSocket communication, real-time driver tracking, BLoC state management and Clean Architecture.",
+    summary: "Ride-hailing app with real-time driver tracking, live updates over sockets, and Clean Architecture.",
+    problem: "Real-time ride-hailing with socket communication, live driver tracking, BLoC, and Clean Architecture.",
     features: [
       "WebSocket communication",
       "Real-time driver tracking",
@@ -271,8 +276,8 @@ const PROJECTS = [
     name: "Full Battery Alarm",
     group: "shop",
     category: "Utility",
-    summary: "Worked on battery-monitoring features for a utility app with 100K+ Play Store downloads (published by a client).",
-    problem: "Utility app for battery monitoring and customizable charging alerts.",
+    summary: "Utility app that alerts when the battery reaches selected levels, and shows battery health, charging stats, and customizable alarms. It reached more than 100,000 Google Play downloads.",
+    problem: "Users need a clear battery status and an alert when charging reaches a level they choose.",
     features: [
       "Battery monitoring",
       "Customizable charging alerts"
@@ -287,30 +292,30 @@ const PROJECTS = [
       }
     ]
   },
-  // {
-  //   slug: "claptofind",
-  //   number: "12",
-  //   name: "ClapToFind",
-  //   group: "shop",
-  //   category: "Phone finder",
-  //   summary: "Phone finder using on-device sound detection.",
-  //   problem: "Clap detection uses TensorFlow Lite and does not use cloud processing.",
-  //   features: [
-  //     "TensorFlow Lite clap detection",
-  //     "No cloud processing"
-  //   ],
-  //   role: "I implemented the on-device clap-detection feature that helps users find misplaced phones. I integrated TensorFlow Lite to detect claps directly on the device without sending audio to cloud services. I also connected the detection functionality with the application's phone-finding behavior.",
-  //   tech: ["Flutter", "Dart", "BLoC", "TensorFlow Lite", "On-device audio detection"],
-  //   links: [],
-  //   linkNote: "Private project"
-  // },
+  {
+    slug: "claptofind",
+    number: "12",
+    name: "ClapToFind",
+    group: "shop",
+    category: "Phone finder",
+    summary: "Phone finder that uses on-device sound detection. Users clap to locate a misplaced phone, with TensorFlow Lite and no cloud processing.",
+    problem: "Clap detection uses TensorFlow Lite and does not send audio to the cloud.",
+    features: [
+      "TensorFlow Lite clap detection",
+      "No cloud processing"
+    ],
+    role: "I implemented the on-device clap-detection feature that helps users find misplaced phones. I integrated TensorFlow Lite to detect claps directly on the device without sending audio to cloud services. I also connected the detection functionality with the application's phone-finding behavior.",
+    tech: ["Flutter", "Dart", "BLoC", "TensorFlow Lite", "On-device audio detection"],
+    links: [],
+    linkNote: "Private project"
+  },
   {
     slug: "taskai",
     number: "13",
     name: "TaskAI",
     group: "shop",
     category: "AI calendar and alarm",
-    summary: "Schedule tasks, set reminders and manage daily activities with voice-based GPT features.",
+    summary: "Smart calendar and alarm app with GPT voice features. Users schedule tasks, set reminders, and manage daily activities with AI support.",
     problem: "An AI-powered calendar and alarm app for scheduling tasks, setting reminders and managing daily activities with voice-based GPT features.",
     features: [
       "Schedule tasks",
@@ -320,8 +325,13 @@ const PROJECTS = [
     ],
     role: "I developed the task management, calendar and reminder experience, including voice-based GPT functionality. My work involved implementing task scheduling, reminders and voice interactions that allow users to turn spoken requests into tasks or reminders. I also worked on connecting these features with the application's daily scheduling workflow.",
     tech: ["Flutter", "Dart", "BLoC", "OpenAI GPT API", "Voice interaction", "Google Calendar integration"],
-    links: [],
-    linkNote: "Private project"
+    links: [
+      {
+        platform: "",
+        label: "Demo",
+        href: "https://drive.google.com/file/d/1kHsNgkvXzIhVoH9OEWSm6ZxxWG5zmsWe/view?usp=sharing"
+      }
+    ]
   }
 ];
 // const PROJECTS = [
